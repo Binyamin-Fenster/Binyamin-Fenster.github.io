@@ -1,11 +1,11 @@
-title: John Doe # your name (or website title) here
+title: Binyamin Fenster # your name (or website title) here
 logo: "/images/logo.png?raw=true" # your photo (or logo) here
 description: > # your text below (remove <br> elements if you don't need line breaks)
-  First description 
+  Hi, I'm an aspiring data analyst and current graduate student pursuing a master's degree in Data Analytics and Computational Social Science from UMass Amherst.
   <br><br>
-  Second description 
+  I'm open to work, so please feel free to reach out!
   <br><br>
-  <a href="https://www.linkedin.com/in/example/">View My LinkedIn Profile</a> 
+  <a href="www.linkedin.com/in/binyamin-fenster-913078307">View My LinkedIn Profile</a> 
   
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
