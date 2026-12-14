@@ -12,7 +12,7 @@
 <img src="images/projectthumbnail.png"/>
 
 ---
-[eGRID Fuel Analysis](http://example.com/)
+[eGRID Fuel Analysis](pdf/BinyaminFenster_FinalProject.html)
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
