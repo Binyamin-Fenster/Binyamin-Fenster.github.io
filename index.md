@@ -8,7 +8,7 @@
 <img src="images/social media stock image.webp"/>
 
 ---
-[Project 2 Title](/pdf/sample_presentation.pdf)
+[Project 2 Title](pdf/DACSS 603 Final Project.html)
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
