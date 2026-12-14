@@ -4,11 +4,11 @@
 
 ### Projects
 
-[Impact of Age on Social Media / Mental Health Proposal](/sample_page)
+[Age & Social Media / Mental Health Proposal](/sample_page)
 <img src="images/social media stock image.webp"/>
 
 ---
-[Project 2 Title](pdf/DACSS 603 Final Project.html)
+[Age & Social Media / Mental Health Analysis](pdf/DACSS 603 Final Project.html)
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
