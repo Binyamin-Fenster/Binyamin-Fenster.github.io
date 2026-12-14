@@ -9,10 +9,10 @@
 
 ---
 [Age & Social Media / Mental Health Analysis](pdf/DACSS 603 Final Project.html)
-<img src="images/dummy_thumbnail.jpg?raw=true"/>
+<img src="images/projectthumbnail.png"/>
 
 ---
-[Project 3 Title](http://example.com/)
+[eGRID Fuel Analysis](http://example.com/)
 <img src="images/dummy_thumbnail.jpg?raw=true"/>
 
 ---
